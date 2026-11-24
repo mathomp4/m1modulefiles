@@ -4,9 +4,9 @@ install lfortran from conda:
 
 cd ~/Lfortran
 wget "https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-$(uname)-$(uname -m).sh"
-bash Miniforge3-$(uname)-$(uname -m).sh -b -p /Users/mathomp4/installed/Core/lfortran/0.48.0
-/Users/mathomp4/installed/Core/lfortran/0.48.0/bin/mamba create -p /Users/mathomp4/installed/Core/lfortran/0.48.0/envs/lf
-/Users/mathomp4/installed/Core/lfortran/0.48.0/bin/mamba install -n lf -y -c conda-forge lfortran
+bash Miniforge3-$(uname)-$(uname -m).sh -b -p /Users/mathomp4/installed/Core/lfortran/0.69.0
+/Users/mathomp4/installed/Core/lfortran/0.69.0/bin/mamba create -p /Users/mathomp4/installed/Core/lfortran/0.69.0/envs/lf
+/Users/mathomp4/installed/Core/lfortran/0.69.0/bin/mamba install -n lf -y -c conda-forge lfortran
 
 --]]
 
@@ -14,7 +14,7 @@ family("Compiler")
 
 local cbindir = pathJoin("/usr/bin")
 
-local version = "0.48.0"
+local version = "0.69.0"
 local compiler = "lfortran"
 local homedir = os.getenv("HOME")
 local installdir = pathJoin(homedir,"installed/Core",compiler,version,"envs/lf")
@@ -22,7 +22,7 @@ local fbindir = pathJoin(installdir,"bin")
 
 -- Setup Modulepath for packages built by this compiler
 local mroot = os.getenv("MODULEPATH_ROOT")
-local mdir  = pathJoin(mroot,"Compiler/lfortran-0.48.0")
+local mdir  = pathJoin(mroot,"Compiler/lfortran-0.69.0")
 prepend_path("MODULEPATH", mdir)
 
 prepend_path("PATH",fbindir)

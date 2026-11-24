@@ -18,7 +18,7 @@ local installdir = pathJoin(homedir,"installed/Core/GEOSpyD")
 
 local miniforge_version = "26.7.2-0"
 local python_version = "py3.13"
-local builddate = "2026-09-08"
+local builddate = "2026-10-08"
 
 local pathdir = pathJoin(miniforge_version,builddate,'envs',python_version)
 local pkgdir = pathJoin(installdir,pathdir)
